@@ -1,4 +1,4 @@
-**Understanding Wildfire Data**
+# **Understanding Wildfire Data**
 
 *A primer for the wildfire area-level enhancement data sets: Where CAL FIRE data come from, how its data files work, how to link them to further information, and what the known caveats are.*
 
